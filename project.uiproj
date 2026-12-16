@@ -1,0 +1,6 @@
+{
+  "Name": "ADM_Git_Branching_Demo",
+  "ProjectType": "Tests",
+  "Description": "Test Automation Project",
+  "MainFile": "Main.xaml"
+}
