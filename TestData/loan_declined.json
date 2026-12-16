@@ -1,4 +1,4 @@
 ﻿[
-  { "Email": "declined.lowincome@adm-demo.com", "Amount": 90000, "Term": 5, "Income": 15000, "Age": 30, "Expected": "Declined" },
+  { "Email": "declined.lowincome@adm-demo.com", "Amount": 95000, "Term": 5, "Income": 15000, "Age": 30, "Expected": "Declined" },
   { "Email": "declined.minor@adm-demo.com", "Amount": 5000, "Term": 2, "Income": 30000, "Age": 17, "Expected": "Declined" }
 ]
