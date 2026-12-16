@@ -1,0 +1,1 @@
+{ "scenario": "Loan approved", "amount": 25000, "term": 5, "income": 120000, "expected": "Approved" }
